@@ -16,6 +16,12 @@ flowchart LR
     D --> E["Comparison Report\n(eval_report.md + .json)"]
 ```
 
+## Architecture Decision & Edge-Case Tests
+
+- **ADR:** [`docs/ADR-001-lexical-rag-baselines.md`](docs/ADR-001-lexical-rag-baselines.md) — deterministic lexical IR baselines and upgrade path to hybrid/dense retrieval.
+- **Edge-Case Tests:** [`tests/test_edge_cases.py`](tests/test_edge_cases.py) — empty faithfulness, unknown strategy validation, and zero-hit MRR/NDCG (**4/4 tests passing**).
+- **Governance:** [`SECURITY.md`](SECURITY.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md)
+
 ## Quick Start
 
 ```bash
