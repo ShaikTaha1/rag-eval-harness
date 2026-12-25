@@ -1,0 +1,6 @@
+[
+  {"query": "How do Snowflake Dynamic Tables handle incremental pipelines?", "relevant_ids": ["doc-1"], "reference_answer": "Dynamic Tables automate incremental transformation pipelines using declarative SQL queries."},
+  {"query": "Track historical customer attribute changes with SCD Type 2", "relevant_ids": ["doc-2"], "reference_answer": "SCD Type 2 tracks changes with effective_from, effective_to, and is_current columns."},
+  {"query": "Reduce Airflow worker slot cost with deferrable operators", "relevant_ids": ["doc-3"], "reference_answer": "Deferrable operators release worker slots while waiting on external triggers."},
+  {"query": "Safety approval gates for mutating AI agent actions", "relevant_ids": ["doc-5"], "reference_answer": "Approval gates block mutating tool calls until a human reviews parameters."}
+]

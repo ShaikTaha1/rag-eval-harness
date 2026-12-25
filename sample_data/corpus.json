@@ -1,0 +1,8 @@
+[
+  {"id": "doc-1", "title": "Snowflake Dynamic Tables", "text": "Dynamic Tables automate incremental transformation pipelines using declarative SQL queries and target freshness lag settings."},
+  {"id": "doc-2", "title": "SCD Type 2 History", "text": "Slowly Changing Dimension Type 2 tracks historical attribute changes with effective_from, effective_to, and is_current flag columns."},
+  {"id": "doc-3", "title": "Airflow Deferrable Operators", "text": "Deferrable operators release worker slots while waiting on external triggers, lowering cluster cost and improving DAG concurrency."},
+  {"id": "doc-4", "title": "Databricks Auto Loader", "text": "Auto Loader incrementally ingests cloud object storage files using cloudFiles with checkpointing and schema evolution modes."},
+  {"id": "doc-5", "title": "Human in the Loop Agents", "text": "Approval gates block mutating agent tool calls until a human reviews the proposed parameters and audit log."},
+  {"id": "doc-6", "title": "Partition Pruning", "text": "Adding explicit date or partition filters in WHERE clauses avoids expensive full-table scans and reduces warehouse credits."}
+]
