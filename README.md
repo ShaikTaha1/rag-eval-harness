@@ -8,6 +8,10 @@ Zero-dependency offline **RAG retrieval evaluation harness**. Benchmarks chunkin
 
 ## Benchmark Pipeline
 
+<p align="center">
+  <img src="./assets/rag-pipeline.svg" alt="RAG Evaluation Harness Pipeline" width="100%" />
+</p>
+
 ```mermaid
 flowchart LR
     A["Corpus Docs + QA Gold Labels"] --> B["Chunker\n(fixed / section-aware)"]
