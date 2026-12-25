@@ -1,0 +1,24 @@
+# RAG Evaluation Harness
+
+[![CI](https://github.com/ShaikTaha1/rag-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/rag-eval-harness/actions)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+Zero-dependency offline **RAG retrieval evaluation harness**. Benchmarks chunking and lexical ranking strategies (`overlap_tf` vs `bm25` vs `bm25_title_boost`) over labeled QA datasets, computing **Precision@K, Recall@K, MRR, NDCG@K, and answer faithfulness token-overlap**—plus a Markdown comparison table.
+
+## Benchmark Pipeline
+
+```mermaid
+flowchart LR
+    A["Corpus Docs + QA Gold Labels"] --> B["Chunker\n(fixed / section-aware)"]
+    B --> C["Retrievers\n(TF-Overlap, BM25, Title-Boost BM25)"]
+    C --> D["Metrics\n(Recall@K, Precision@K, MRR, NDCG@K)"]
+    D --> E["Comparison Report\n(eval_report.md + .json)"]
+```
+
+## Quick Start
+
+```bash
+python3 -m rag_eval.cli benchmark --corpus sample_data/corpus.json --qa sample_data/qa.json --k 3 --out artifacts
+python3 -m unittest discover -s tests -v
+```
